@@ -3,3 +3,4 @@
 # Swift build artifacts
 macos/.build/
 macos/build/
+.env
